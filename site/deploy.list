@@ -1,0 +1,11 @@
+# Files that go into the webroot, relative to the site directory. Nothing else is copied,
+# and anything in the webroot that isn't on this list (except status.json) is removed.
+index.html
+site.css
+land.js
+case.json
+board-top.png
+fonts/jetbrains-mono-latin-400-normal.woff2
+fonts/jetbrains-mono-latin-500-normal.woff2
+fonts/jetbrains-mono-latin-600-normal.woff2
+fonts/jetbrains-mono-latin-700-normal.woff2

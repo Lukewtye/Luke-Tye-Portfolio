@@ -1,0 +1,12 @@
+{
+  "name": "luketye-dev",
+  "private": true,
+  "description": "luketye.dev: page, case model and Pi status",
+  "scripts": {
+    "build": "esbuild src/land.js --bundle --minify --format=esm --target=es2020 --legal-comments=eof --outfile=land.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.188.0"
+  }
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke Tye</title>
+<meta name="color-scheme" content="dark">
+<link rel="preload" href="fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/jetbrains-mono-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<meta data-copy="meta.description" name="description" content="Luke Tye: computer science at Oregon State, focused on security. This site is served from a Raspberry Pi in a case I designed.">
+</head>
+<body>
+<header id="top">
+  <div class="row">
+  <div class="left-h"><a class="name" href="#">Luke Tye</a>
+    <nav aria-label="Sections"><a href="#case">case</a><a href="#build">build</a><a href="#projects">projects</a></nav></div>
+  <!-- Tabler icons (MIT): stroked, no box, colour inherited -->
+  <div class="icons">
+    <a href="https://github.com/Lukewtye" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5"/></svg></a>
+    <a href="https://www.linkedin.com/in/luke-tye-127570257/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11v5"/><path d="M8 8v.01"/><path d="M12 16v-5"/><path d="M16 16v-3a2 2 0 1 0 -4 0"/><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10"/></svg></a>
+    <a href="mailto:luke.w.tye@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10"/><path d="M3 7l9 6l9 -6"/></svg></a>
+    <span class="off" role="img" aria-label="Résumé, not yet" title="Résumé, not yet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2"/><path d="M11 12.5a1.5 1.5 0 0 0 -3 0v3a1.5 1.5 0 0 0 3 0"/><path d="M13 11l1.5 6l1.5 -6"/></svg></span>
+  </div>
+  </div>
+  <p class="stat" id="status" aria-live="polite"><i></i><b>lukepi</b><span data-k="up" hidden></span><span data-k="load" hidden></span><span data-k="temp" hidden></span><span data-k="when">connecting</span></p>
+</header>
+
+<div class="split">
+  <div class="col">
+    <!-- ============ screen 1 ============ -->
+    <section class="screen hero" data-step="0">
+      <h1>Luke Tye</h1>
+      <p data-copy="hero.role" class="role">Cybersecurity Student at Oregon State</p>
+      <div class="bio">
+        <p data-copy="hero.bio.1">I learn systems and new concepts best by putting them into practice. The computer on the right is a full Raspberry Pi Homelab, complete with an SSD and a screen for a dashboard. It serves this webpage, backs up my Notion every night, serves as an ad blocker, and monitors prices for me three times a day.</p>
+        <p data-copy="hero.bio.2">Below is how the case is constructed as well as what services runs on it.</p>
+      </div>
+    </section>
+
+    <!-- ============ screen 2: the case, part by part ============ -->
+    <section class="screen" id="case" data-step="1">
+      <h2 data-copy="case.heading">The case</h2>
+      <div class="prose">
+        <p data-copy="case.intro.1">Four printed parts and sixteen magnets around a Pi 5, an NVMe drive and the official 5 inch touchscreen. I modeled it in OpenSCAD, so every dimension is a parameter; making changing the glass clearance altering one number, not a full redraw.</p>
+        <p data-copy="case.intro.2">Hover a part to find it on the model, or click a number on the model to jump to the part.</p>
+      </div>
+
+      <ol class="parts">
+        <li data-part="bezel" tabindex="0"><span class="n">1</span><div><b data-copy="case.part1.name">Bezel</b><span data-copy="case.part1.spec" class="spec">front frame · black PETG filament</span>
+          <p data-copy="case.part1.text">A 2 mm lip holds the display glass with 0.3 mm of clearance, so the glass sits snug without being clamped.</p></div></li>
+        <li data-part="display" tabindex="0"><span class="n">2</span><div><b data-copy="case.part2.name">Touch Display 2</b><span data-copy="case.part2.spec" class="spec">5 in · 1280 × 720 · landscape</span>
+          <p data-copy="case.part2.text">The official Raspberry Pi panel. It runs a small dashboard: the same time, uptime, load and temperature shown on the model's screen, with lots of room to add features.</p></div></li>
+        <li data-part="plate" tabindex="0"><span class="n">3</span><div><b data-copy="case.part3.name">Chassis plate</b><span data-copy="case.part3.spec" class="spec">structural · white PETG filament</span>
+          <p data-copy="case.part3.text">The backbone of the case. It clamps the display from behind and carries the Pi on standoffs, so the screen and the board are fixed to one part and the shells are only covers.</p></div></li>
+        <li data-part="pi" tabindex="0"><span class="n">4</span><div><b data-copy="case.part4.name">Raspberry Pi 5</b><span data-copy="case.part4.spec" class="spec">8 GB · BCM2712, 4× Cortex-A76 · Active Cooler</span>
+          <p data-copy="case.part4.text">Runs Raspberry Pi OS (Debian 13) with Docker for the services and systemd for everything that has to survive a reboot.</p>
+          <button class="more" type="button" aria-expanded="false" aria-controls="comps-pi">See the board, part by part <span aria-hidden="true">+</span></button>
+          <div class="comps-wrap" id="comps-pi"><ul class="comps"><li data-i="0" data-comp="soc">BCM2712, quad-core Cortex-A76</li><li data-i="1" data-comp="rp1">RP1 I/O controller</li><li data-i="2" data-comp="gpio">40-pin GPIO header</li><li data-i="3" data-comp="usb">2× USB 3.0 + 2× USB 2.0</li><li data-i="4" data-comp="eth">Gigabit Ethernet</li><li data-i="5" data-comp="hdmi0 hdmi1">2× micro-HDMI, 4Kp60</li><li data-i="6" data-comp="usbc">USB-C power, 5 V / 5 A</li></ul></div></div></li>
+        <li data-part="ssd" tabindex="0"><span class="n">5</span><div><b data-copy="case.part5.name">X1001 HAT + NVMe SSD</b><span data-copy="case.part5.spec" class="spec">Geekworm X1001 · Patriot P320 256 GB · PCIe</span>
+          <p data-copy="case.part5.text">The Pi boots from this drive instead of the microSD card. It mounts on top and leaves the 40-pin GPIO header free. Required due to volume of writes.</p></div></li>
+        <li data-part="cover" tabindex="0"><span class="n">6</span><div><b data-copy="case.part6.name">Rear cover</b><span data-copy="case.part6.spec" class="spec">magnetic · black PETG filament</span>
+          <p data-copy="case.part6.text">Held on by magnets, so it comes off without tools. The ports open at the rim and the slots over the board are for airflow.</p></div></li>
+        <li data-part="stand" tabindex="0"><span class="n">7</span><div><b data-copy="case.part7.name">Stand</b><span data-copy="case.part7.spec" class="spec">removeable part · 18° lean</span>
+          <p data-copy="case.part7.text">Leans the screen back so it reads from a desk chair.</p></div></li>
+      </ol>
+
+    </section>
+  </div>
+
+  <div class="panel">
+    <div id="model">
+      <canvas id="gl" role="img" aria-label="The Raspberry Pi that serves this site, in its 3D-printed case. Drag to turn it; shake it to take it apart."></canvas>
+      <button class="prompt" id="prompt" type="button"><b>Shake to explode</b><small>drag it back and forth, fast</small></button>
+      <button id="again" type="button" hidden>Reassemble</button>
+      <div id="tags"></div>
+      <div id="burst" aria-hidden="true"><svg viewBox="0 0 400 300">
+        <defs><pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><circle cx="4.5" cy="4.5" r="1.9" fill="#b8230f"/></pattern></defs>
+        <g stroke="#0e1012" stroke-width="5" stroke-linecap="round">
+          <line x1="200" y1="150" x2="12" y2="40"/><line x1="200" y1="150" x2="392" y2="30"/><line x1="200" y1="150" x2="2" y2="230"/><line x1="200" y1="150" x2="398" y2="262"/><line x1="200" y1="150" x2="200" y2="-30"/><line x1="200" y1="150" x2="110" y2="320"/><line x1="200" y1="150" x2="300" y2="322"/>
+        </g>
+        <polygon points="200.0,12.7 223.3,58.6 270.1,18.1 267.5,71.2 339.1,41.5 286.2,105.1 351.6,101.0 326.7,130.3 377.2,150.0 307.1,166.6 399.9,214.6 297.3,200.7 347.0,264.7 265.1,226.0 275.5,292.3 220.8,231.4 200.0,303.8 174.6,249.6 126.8,287.8 130.0,231.7 59.2,259.8 113.9,194.9 11.8,210.8 81.3,168.4 20.6,150.0 99.5,134.4 6.5,87.5 102.6,99.3 57.4,38.8 127.5,65.4 122.9,4.9 174.3,49.1" fill="#ff4f2e" stroke="#0e1012" stroke-width="6" stroke-linejoin="round"/>
+        <polygon points="200.0,12.7 223.3,58.6 270.1,18.1 267.5,71.2 339.1,41.5 286.2,105.1 351.6,101.0 326.7,130.3 377.2,150.0 307.1,166.6 399.9,214.6 297.3,200.7 347.0,264.7 265.1,226.0 275.5,292.3 220.8,231.4 200.0,303.8 174.6,249.6 126.8,287.8 130.0,231.7 59.2,259.8 113.9,194.9 11.8,210.8 81.3,168.4 20.6,150.0 99.5,134.4 6.5,87.5 102.6,99.3 57.4,38.8 127.5,65.4 122.9,4.9 174.3,49.1" fill="url(#dots)" opacity=".55"/>
+        <polygon points="200.0,37.9 221.5,82.0 272.2,42.6 258.3,98.7 324.5,83.0 288.7,123.8 333.1,137.4 297.5,159.2 324.7,186.9 279.4,192.7 289.2,228.5 241.1,211.0 235.2,261.5 200.0,232.4 167.3,253.3 157.5,213.2 97.5,240.3 110.7,198.1 57.2,192.3 105.1,159.0 34.1,134.3 118.3,125.8 65.9,77.8 138.3,95.7 136.2,55.2 178.7,82.6" fill="#ffe14d" stroke="#0e1012" stroke-width="5" stroke-linejoin="round"/>
+        <g transform="rotate(-8 200 150)" font-family="Bangers, Impact, 'Arial Black', sans-serif" font-size="84" text-anchor="middle" letter-spacing="2">
+          <text x="206" y="182" fill="#0e1012" textLength="290" lengthAdjust="spacingAndGlyphs">KABOOM!</text>
+          <text x="200" y="176" fill="#ff4f2e" stroke="#0e1012" stroke-width="4" paint-order="stroke" textLength="290" lengthAdjust="spacingAndGlyphs">KABOOM!</text>
+          <text x="197" y="172" fill="none" stroke="#fff" stroke-width="1.5" opacity=".7" textLength="290" lengthAdjust="spacingAndGlyphs">KABOOM!</text>
+        </g>
+      </svg></div>
+      <div id="flash"></div>
+    </div>
+  </div>
+</div>
+
+<main class="after">
+  <section class="build" id="build">
+    <div>
+      <h2 data-copy="build.printing.heading">Printing it</h2>
+      <div class="prose">
+        <p data-copy="build.printing.text">Printed on an Elegoo Centauri Carbon 2, black with white accents. <span class="todo">Material, layer height, print time per part, whether anything needed supports, and what failed on the first prints.</span></p>
+      </div>
+
+    </div>
+    <div>
+      <h2 data-copy="build.ssd.heading">Why an SSD instead of the microSD card</h2>
+      <div class="prose">
+        <p data-copy="build.ssd.text">A microSD card has no standard way to report wear, so it gives no warning before it fails, and a power cut in the middle of a write can corrupt it. An NVMe drive reports its own health and is rated for a known amount of writing. The SD card came included in with the Raspberry Pi, but without an official rating, running the entire Homelab off of the micro SD card creates much greater risk of corruption.</p>
+      </div>
+      <div class="figs">
+        <div><b><span data-k="ssd-day">2.2</span> GB</b><span data-copy="build.ssd.figure1.caption">written per day, averaged since the last boot</span></div>
+        <div><b><span data-k="ssd-life">0</span>%</b><span data-copy="build.ssd.figure2.caption">of the drive's rated life used, as the drive reports it</span></div>
+      </div>
+      <p class="note" data-k="ssd-src">measured on the Pi, Dec 22, 2026</p>
+      <table>
+        <tr><th></th><th>microSD (before)</th><th>NVMe SSD (now)</th></tr>
+        <tr><td>Health reporting</td><td>none</td><td>SMART: 0% used, 0 media errors</td></tr>
+        <tr><td>Rated endurance</td><td>rarely published</td><td>120 TB written</td></tr>
+        <tr><td>Link to the Pi</td><td>SD bus, up to 104 MB/s</td><td>PCIe Gen 2 ×1, 5 GT/s</td></tr>
+        <tr><td>Written so far</td><td>no counter</td><td>169 GB lifetime</td></tr>
+        <tr><td>Unclean power losses</td><td>not tracked</td><td>3, no media errors</td></tr>
+      </table>
+      <p data-copy="build.ssd.footnote" class="note">At 2.2 GB a day, 120 TB lasts well past the drive's 5-year warranty. Swap lives in compressed RAM (zram), so memory pressure doesn't turn into flash writes.</p>
+    </div>
+  </section>
+  <section id="projects">
+    <h2 data-copy="projects.heading">What runs on it</h2>
+    <p data-copy="projects.intro" class="prose">Everything here runs on the Pi above, unless it says otherwise.</p>
+    <div class="proj">
+      <div><h3 data-copy="projects.1.name">pi-mcp</h3><p data-copy="projects.1.sub" class="sub">Python · MCP server · live</p>
+        <p data-copy="projects.1.text">Gives an AI agent three tools into my own hardware: a read-only health snapshot, a shell with a clamped timeout and capped output, and a Docker restart. Written in Python, two transports, behind a bearer token and a tailnet-only bind.</p>
+        <p data-copy="projects.1.tags" class="tags">Python · FastMCP · systemd · Tailscale</p></div>
+      <div><h3 data-copy="projects.2.name">Price monitor</h3><p data-copy="projects.2.sub" class="sub">n8n in Docker · live since June</p>
+        <p data-copy="projects.2.text">Dozens of products across Amazon and other sites, scraped from the page and checked three times a day, with a Slack alert and a row in Notion when a price drops. I had a critical bug; it ran for weeks firing nothing, with the root cause being one trailing space outside a <code>{{ }}</code> that made n8n read the condition as text.</p>
+        <p data-copy="projects.2.tags" class="tags">n8n · Docker · JavaScript</p></div>
+      <div><h3 data-copy="projects.3.name">Notion backup</h3><p data-copy="projects.3.sub" class="sub">nightly · git</p>
+        <p data-copy="projects.3.text">Exports my Notion workspace every night and commits it to git, so my notes never live in only one place. <span class="todo">Layer 2: what it adds.</span></p></div>
+      <div><h3 data-copy="projects.4.name">savedsort</h3><p data-copy="projects.4.sub" class="sub">in progress</p>
+        <p data-copy="projects.4.text">Links I save on Instagram and TikTok get categorized by a classifier step and filed into Notion, so a saved video turns into something I can find again.</p></div>
+    </div>
+  </section>
+
+</main>
+<footer><svg class="sig" viewBox="0 0 156 78" role="img" aria-label="Luke Tye, signature"><path fill="currentColor" fill-rule="evenodd" d="M76.21 73.43C76.44 73.25 77.03 72.97 77.51 72.80C78.39 72.49 78.39 72.49 78.96 72.75C79.63 73.04 80.19 73.07 80.62 72.83C80.80 72.73 81.47 72.36 82.12 71.99C84.13 70.87 84.95 70.52 86.28 70.19C86.99 70.01 88.01 69.70 88.55 69.49C89.27 69.21 89.88 69.08 90.86 69.00C92.91 68.82 94.56 68.66 96.00 68.51C96.72 68.43 97.79 68.31 98.38 68.25C98.98 68.19 99.71 68.19 100.09 68.25C100.46 68.31 101.07 68.31 101.52 68.24C101.96 68.18 102.68 68.13 103.12 68.12C104.44 68.11 108.12 67.05 111.06 65.84C111.41 65.70 112.22 65.41 112.88 65.18C113.53 64.96 114.32 64.66 114.62 64.50C114.92 64.35 115.45 64.14 115.80 64.04C116.15 63.93 116.67 63.71 116.95 63.55C117.23 63.38 117.55 63.25 117.65 63.25C117.76 63.25 118.53 62.91 119.38 62.49C120.68 61.85 121.07 61.59 121.89 60.79C123.01 59.70 123.79 58.48 124.13 57.28C124.26 56.83 124.51 56.09 124.68 55.63C124.85 55.18 125.08 54.41 125.18 53.92C125.28 53.43 125.50 52.67 125.67 52.23C125.84 51.80 126.07 51.17 126.19 50.85C126.61 49.63 127.89 48.56 129.38 48.19C129.82 48.07 130.43 47.84 130.72 47.67C131.02 47.50 131.55 47.27 131.89 47.17C132.64 46.95 133.12 46.48 133.12 45.99C133.13 45.23 132.15 45.33 130.10 46.32C129.17 46.76 128.42 46.87 128.15 46.60C127.82 46.27 127.82 46.28 130.62 41.19C131.19 40.16 131.82 39.01 132.03 38.63C132.23 38.26 132.49 37.81 132.61 37.63C132.74 37.46 133.19 36.61 133.62 35.75C134.05 34.89 134.44 34.13 134.50 34.06C134.92 33.53 136.88 29.90 136.88 29.65C136.88 29.29 136.48 29.00 136.00 29.00C135.54 29.00 134.79 29.43 134.38 29.94C134.19 30.16 133.06 31.10 131.81 32.06C131.11 32.61 129.37 34.07 128.25 35.06C126.44 36.66 124.05 38.58 123.52 38.86C123.14 39.07 122.89 39.03 122.58 38.72C122.30 38.43 122.30 38.41 122.33 35.24C122.36 32.24 122.38 32.00 122.67 31.11C123.29 29.21 123.21 28.23 122.42 28.15C121.91 28.10 121.25 28.85 120.95 29.80C120.63 30.82 117.48 35.46 116.04 37.04C115.38 37.76 115.16 38.21 115.30 38.56C115.40 38.83 116.04 38.80 116.53 38.50C117.50 37.91 117.81 38.24 118.11 40.21C118.39 41.98 118.61 42.53 119.19 42.80C119.68 43.04 119.84 42.99 121.15 42.23C123.25 41.02 123.99 40.61 124.88 40.15C125.39 39.88 126.14 39.48 126.55 39.26C127.37 38.83 127.65 38.79 127.87 39.06C128.14 39.38 127.91 40.09 126.92 42.06C125.96 43.97 125.00 46.20 125.00 46.53C125.00 47.16 124.68 47.54 123.27 48.60C121.02 50.29 120.53 50.52 119.44 50.43C118.71 50.36 118.47 50.40 118.00 50.61C117.69 50.75 117.18 50.87 116.86 50.87C116.54 50.87 116.04 50.96 115.75 51.06C115.31 51.22 115.05 51.22 114.06 51.10C112.69 50.93 111.41 51.07 110.43 51.52C109.87 51.77 109.54 51.80 106.94 51.88C104.06 51.97 104.06 51.97 102.06 52.56C100.96 52.89 99.81 53.28 99.50 53.44C99.19 53.60 98.68 53.79 98.37 53.87C98.06 53.95 97.52 54.18 97.17 54.38C96.82 54.57 96.17 54.83 95.73 54.94C95.30 55.06 94.62 55.28 94.24 55.44C93.85 55.61 93.16 55.83 92.70 55.95C92.24 56.06 91.53 56.36 91.12 56.61C89.34 57.69 81.36 65.26 79.41 67.71C79.02 68.21 78.53 68.69 78.32 68.79C78.11 68.89 77.45 69.21 76.85 69.49C75.30 70.22 74.86 70.87 74.83 72.45C74.81 73.64 75.39 74.05 76.21 73.43ZM96.12 66.06C95.68 65.96 94.64 65.67 93.81 65.41C91.83 64.80 91.13 64.79 89.90 65.36C88.89 65.82 88.55 65.81 88.06 65.32C87.11 64.37 87.94 62.66 90.58 60.12C91.84 58.92 92.51 58.52 93.93 58.13C94.48 57.98 95.18 57.73 95.50 57.56C96.04 57.28 96.54 57.06 98.62 56.23C99.13 56.02 99.75 55.72 99.99 55.55C100.23 55.39 100.47 55.25 100.52 55.25C100.57 55.25 101.37 54.91 102.30 54.50C104.12 53.70 104.42 53.64 105.27 53.95C106.07 54.24 111.10 53.99 113.00 53.56C113.72 53.40 115.04 53.17 115.93 53.06C116.82 52.94 118.08 52.69 118.73 52.49C119.38 52.29 119.97 52.12 120.05 52.12C120.12 52.12 120.67 51.90 121.25 51.62C122.35 51.11 122.84 51.02 123.10 51.28C123.38 51.55 123.31 51.85 121.97 55.76C121.15 58.17 119.66 60.38 118.17 61.41C117.57 61.82 115.83 62.42 114.17 62.80C112.94 63.07 112.52 63.27 110.50 64.54C110.26 64.69 109.73 64.80 108.84 64.87C108.12 64.92 107.42 65.03 107.28 65.11C106.63 65.46 105.91 65.51 105.10 65.25C103.97 64.90 102.76 64.92 101.48 65.33C100.39 65.67 97.64 66.26 97.20 66.24C97.05 66.23 96.57 66.15 96.12 66.06ZM45.38 50.66C45.89 50.46 46.70 50.21 47.17 50.13C47.85 50.00 48.13 49.87 48.56 49.50C48.92 49.19 49.28 49.01 49.64 48.95C50.23 48.86 50.50 48.69 50.50 48.42C50.50 48.17 49.56 48.20 48.81 48.49C48.47 48.62 47.79 48.80 47.29 48.88C46.65 48.98 46.21 49.14 45.74 49.45C45.13 49.84 44.99 49.87 44.13 49.87C43.61 49.87 42.88 49.79 42.50 49.70C40.58 49.22 39.25 48.81 38.69 48.53C38.34 48.36 37.53 48.03 36.88 47.81C35.54 47.36 34.39 46.90 33.39 46.41C32.26 45.86 27.37 44.58 24.85 44.19C24.39 44.12 24.00 43.85 24.00 43.62C24.00 43.48 24.21 43.29 25.51 42.27C27.22 40.93 29.57 37.66 30.19 35.75C30.31 35.37 30.53 34.81 30.69 34.50C30.95 33.96 31.41 32.00 32.00 28.88C32.15 28.08 32.40 27.13 32.56 26.75C32.72 26.37 32.95 25.70 33.06 25.25C33.18 24.80 33.40 24.13 33.56 23.75C33.72 23.37 33.94 22.63 34.05 22.09C34.15 21.56 34.35 20.91 34.49 20.65C34.62 20.39 34.88 19.73 35.06 19.18C35.39 18.16 36.02 17.16 36.54 16.82C36.72 16.70 37.36 16.58 38.26 16.51C39.04 16.44 39.77 16.36 39.88 16.32C39.98 16.29 40.64 16.17 41.35 16.07C42.05 15.97 43.03 15.74 43.53 15.57C44.03 15.40 44.72 15.20 45.06 15.12C45.41 15.05 45.88 14.83 46.12 14.64C46.37 14.45 47.29 13.90 48.18 13.43C49.35 12.80 50.03 12.34 50.69 11.72C51.83 10.66 52.04 10.23 51.98 9.17C51.93 8.41 51.90 8.34 51.31 7.75C50.58 7.01 50.19 6.88 48.75 6.88C47.42 6.87 46.98 7.00 46.37 7.56C45.95 7.93 45.79 8.00 45.28 8.00C44.91 8.00 44.52 8.10 44.25 8.25C44.01 8.39 43.59 8.60 43.31 8.72C42.37 9.13 40.48 10.13 39.90 10.54C38.67 11.39 37.39 12.38 36.25 13.36C34.59 14.78 34.53 14.80 32.63 14.71C31.77 14.66 29.74 14.51 28.12 14.36C26.51 14.22 24.91 14.10 24.56 14.10C23.62 14.11 21.62 15.06 21.62 15.51C21.63 15.84 22.34 16.06 23.74 16.14C24.54 16.19 25.89 16.29 26.75 16.36C27.61 16.43 28.99 16.53 29.81 16.57C30.63 16.60 31.44 16.70 31.62 16.79C32.12 17.03 32.11 17.65 31.57 18.54C30.34 20.59 29.52 22.44 28.44 25.69C28.00 26.99 27.51 28.37 27.34 28.75C27.17 29.13 27.00 29.66 26.95 29.94C26.83 30.56 25.67 34.04 25.38 34.62C25.26 34.87 25.04 35.48 24.88 35.99C24.20 38.27 22.95 39.83 20.99 40.82C20.62 41.01 19.78 41.53 19.12 41.99C17.94 42.81 17.94 42.81 16.75 42.80C15.82 42.80 15.34 42.73 14.52 42.46C13.20 42.03 12.77 42.04 11.28 42.51C8.85 43.29 7.55 44.36 6.49 46.47C6.00 47.42 6.08 47.76 6.91 48.13C7.64 48.46 8.21 48.43 9.88 47.99C10.67 47.78 11.93 47.44 12.69 47.25C13.96 46.92 15.85 46.17 17.06 45.52C17.69 45.18 18.62 45.18 19.81 45.51C20.29 45.64 21.18 45.86 21.78 46.00C22.38 46.14 23.16 46.37 23.53 46.52C23.89 46.66 24.75 46.94 25.44 47.13C26.12 47.32 27.00 47.59 27.38 47.73C27.75 47.87 28.60 48.14 29.25 48.32C29.90 48.51 31.20 48.88 32.12 49.15C33.84 49.65 34.50 49.82 37.47 50.51C39.85 51.07 40.22 51.11 42.44 51.07C44.33 51.04 44.49 51.02 45.38 50.66ZM111.11 47.99C111.55 47.92 112.13 47.75 112.40 47.61C112.78 47.42 113.10 47.37 113.85 47.39C114.99 47.42 116.71 47.09 117.50 46.69C117.81 46.53 118.48 46.28 119.00 46.13C120.42 45.71 123.12 44.10 123.34 43.54C123.54 43.02 122.60 43.00 121.06 43.49C120.43 43.70 119.61 43.90 119.24 43.94C118.87 43.99 117.86 44.19 117.00 44.39C116.14 44.60 114.82 44.81 114.06 44.88C113.31 44.94 112.20 45.06 111.60 45.14C110.34 45.31 109.10 45.23 108.15 44.94C107.10 44.62 104.91 42.41 103.94 40.69C102.56 38.24 102.12 37.31 101.34 35.25C100.97 34.26 100.85 27.33 101.18 26.18C101.82 24.00 103.92 21.27 107.14 18.43C109.69 16.18 113.99 13.56 115.65 13.25C116.00 13.18 117.56 13.12 119.11 13.12C121.56 13.12 122.05 13.09 122.75 12.88C125.73 11.98 127.76 11.06 128.14 10.45C128.66 9.59 128.40 9.19 126.81 8.45C125.63 7.90 124.61 7.77 123.04 7.98C122.17 8.10 119.98 8.82 119.56 9.13C118.83 9.67 116.80 10.62 116.37 10.63C115.76 10.63 113.50 9.56 111.68 8.42C110.15 7.47 107.75 6.32 106.44 5.92C106.09 5.81 105.48 5.59 105.07 5.41C104.67 5.24 103.91 5.02 103.39 4.93C102.86 4.83 102.16 4.67 101.81 4.57C100.18 4.11 98.37 3.94 95.12 3.94C91.94 3.95 91.94 3.95 90.31 4.49C88.53 5.08 87.71 5.55 86.82 6.50C86.06 7.32 85.85 7.85 85.83 9.00C85.81 10.12 85.98 10.45 86.81 10.94C87.56 11.38 87.67 11.29 87.56 10.27C87.46 9.27 87.60 8.86 88.23 8.21C88.89 7.52 89.29 7.31 90.69 6.92C91.88 6.58 92.06 6.56 94.50 6.56C97.02 6.56 97.09 6.57 98.47 6.97C99.25 7.19 100.15 7.51 100.47 7.67C100.80 7.83 101.29 8.04 101.56 8.13C101.84 8.22 102.28 8.43 102.55 8.59C102.82 8.76 103.33 9.00 103.68 9.12C104.03 9.24 104.56 9.47 104.85 9.61C105.15 9.76 105.82 10.04 106.35 10.24C107.70 10.74 108.85 11.21 109.44 11.51C109.71 11.65 110.30 11.89 110.75 12.04C112.02 12.47 111.88 12.85 110.12 13.76C109.61 14.03 108.65 14.59 108.00 15.00C107.35 15.42 106.68 15.81 106.52 15.88C106.15 16.04 104.53 17.02 103.56 17.67C98.88 20.85 97.29 23.16 96.37 28.12C96.14 29.36 96.24 32.96 96.56 35.31C97.20 39.89 97.44 40.49 99.42 42.57C100.13 43.32 101.04 44.19 101.45 44.50C101.85 44.81 102.60 45.46 103.12 45.96C104.15 46.93 105.76 47.81 106.85 48.00C107.72 48.14 110.20 48.14 111.11 47.99ZM10.52 45.55C10.56 45.35 12.13 44.62 12.53 44.62C12.82 44.62 12.81 44.91 12.51 45.18C11.97 45.67 10.44 45.96 10.52 45.55ZM66.98 43.36C70.47 41.30 74.65 37.80 74.92 36.70C75.04 36.24 74.73 35.75 74.31 35.75C73.99 35.75 72.46 36.91 71.25 38.07C69.91 39.36 68.39 40.02 67.38 39.75C66.50 39.51 65.25 37.78 65.25 36.79C65.25 36.21 65.73 35.73 66.91 35.13C67.47 34.84 67.99 34.55 68.06 34.50C68.13 34.44 68.50 34.30 68.88 34.18C70.75 33.59 72.96 32.27 73.69 31.33C74.09 30.79 74.12 29.93 73.74 29.45C73.41 29.04 72.20 28.21 71.64 28.02C71.03 27.81 68.22 27.83 67.71 28.05C67.48 28.14 67.15 28.39 66.97 28.61C66.46 29.22 65.25 31.09 65.04 31.60C64.94 31.86 64.69 32.32 64.49 32.64C64.29 32.95 64.06 33.54 63.99 33.95C63.79 34.99 63.58 35.33 62.88 35.68C62.48 35.89 62.08 36.25 61.71 36.72C61.16 37.44 60.33 38.19 59.78 38.49C59.12 38.84 58.54 38.23 57.88 36.47C56.97 34.05 57.02 33.85 58.57 33.13C59.79 32.57 60.73 31.74 61.48 30.58C62.69 28.72 62.07 27.73 59.83 27.92C58.72 28.01 57.80 28.46 57.12 29.22C55.71 30.83 54.93 30.58 55.32 28.65C55.84 26.13 57.31 23.85 58.94 23.04C59.46 22.77 60.72 21.52 61.00 21.00C61.12 20.76 61.41 19.97 61.63 19.25C62.16 17.55 62.19 16.48 61.72 15.56C61.55 15.22 61.34 14.71 61.25 14.44C61.17 14.16 60.89 13.46 60.63 12.88C60.37 12.29 59.95 11.26 59.69 10.59C59.43 9.91 59.12 9.31 58.99 9.25C58.31 8.88 57.92 9.30 57.74 10.58C57.63 11.37 56.93 14.03 56.37 15.81C56.24 16.23 56.02 17.07 55.89 17.69C54.66 23.42 54.81 23.00 53.08 25.56C52.67 26.17 52.09 27.13 51.81 27.68C50.90 29.44 50.55 30.07 50.23 30.51C49.80 31.10 49.25 32.48 49.25 32.97C49.25 33.51 49.66 33.53 49.94 33.00C50.04 32.80 50.28 32.53 50.47 32.42C50.66 32.30 50.94 32.09 51.09 31.96C51.38 31.71 51.38 31.71 51.38 32.04C51.38 32.62 50.87 34.74 50.44 35.99C50.21 36.65 49.93 37.57 49.82 38.04C49.71 38.50 49.53 39.07 49.42 39.29C49.06 39.96 49.12 41.23 49.54 41.86C49.92 42.44 50.41 42.64 50.71 42.34C50.96 42.09 51.78 39.92 52.05 38.80C52.17 38.33 52.40 37.59 52.56 37.17C52.73 36.75 52.90 36.12 52.95 35.77C53.18 33.99 54.23 33.94 54.68 35.68C54.82 36.23 54.88 37.06 54.88 38.83C54.88 41.48 54.92 41.71 55.60 42.41C56.34 43.18 56.55 43.11 58.91 41.44C60.03 40.64 61.24 39.74 61.60 39.44C62.64 38.56 62.88 38.67 63.12 40.18C63.20 40.64 63.34 41.22 63.43 41.47C63.53 41.73 63.71 42.29 63.82 42.72C64.09 43.72 64.42 44.00 65.28 44.00C65.81 44.00 66.08 43.90 66.98 43.36ZM140.98 43.36C144.47 41.30 148.65 37.80 148.92 36.70C149.04 36.24 148.73 35.75 148.31 35.75C147.99 35.75 146.46 36.91 145.25 38.07C143.91 39.36 142.39 40.02 141.38 39.75C140.50 39.51 139.25 37.78 139.25 36.79C139.25 36.21 139.73 35.73 140.91 35.13C141.47 34.84 141.99 34.55 142.06 34.50C142.13 34.44 142.50 34.30 142.88 34.18C144.75 33.59 146.96 32.27 147.69 31.33C148.09 30.79 148.12 29.93 147.74 29.45C147.41 29.04 146.20 28.21 145.64 28.02C145.03 27.81 142.22 27.83 141.71 28.05C141.48 28.14 141.15 28.39 140.97 28.61C140.46 29.22 139.25 31.09 139.04 31.60C138.94 31.86 138.69 32.32 138.49 32.64C138.29 32.95 138.06 33.54 137.99 33.95C137.82 34.88 137.48 35.48 136.92 35.87C136.07 36.45 135.97 37.03 136.59 37.76C136.86 38.08 136.93 38.33 137.02 39.33C137.08 39.99 137.24 40.84 137.37 41.23C137.49 41.62 137.70 42.29 137.82 42.72C138.09 43.72 138.42 44.00 139.28 44.00C139.81 44.00 140.08 43.90 140.98 43.36ZM37.63 41.09C40.24 38.99 40.25 38.99 40.69 39.03C41.06 39.06 41.06 39.06 41.06 40.52C41.06 41.77 41.10 42.01 41.30 42.24C41.58 42.54 42.00 42.57 42.47 42.32C42.94 42.08 45.42 39.53 45.67 39.04C45.95 38.49 45.94 38.44 45.43 37.97C44.84 37.44 44.88 37.20 45.88 35.37C46.69 33.89 47.60 32.19 48.04 31.31C48.41 30.57 48.40 29.67 48.00 29.35C47.40 28.87 46.36 29.35 45.99 30.30C45.69 31.06 44.45 32.67 43.26 33.86C42.59 34.52 41.76 35.41 41.40 35.82C40.37 37.05 38.29 38.31 37.70 38.08C37.25 37.91 37.43 37.50 39.01 34.98C40.36 32.83 41.12 31.56 41.12 31.46C41.12 31.40 41.30 31.11 41.51 30.80C42.03 30.04 42.37 29.26 42.37 28.80C42.38 27.94 41.37 27.70 40.29 28.31C39.96 28.50 39.41 28.75 39.06 28.87C38.39 29.11 37.07 29.89 36.38 30.47C36.13 30.67 35.73 30.96 35.47 31.11C34.89 31.46 34.47 32.04 34.52 32.41C34.58 32.78 34.98 32.83 35.65 32.53C36.85 32.00 36.80 32.75 35.49 34.69C35.31 34.96 34.88 35.72 34.55 36.38C33.94 37.56 33.94 37.56 33.94 39.19C33.94 41.02 34.08 41.67 34.61 42.24C35.25 42.91 35.49 42.82 37.63 41.09ZM65.88 32.77C65.88 31.87 67.19 30.27 67.78 30.44C68.14 30.54 68.75 31.19 68.75 31.46C68.75 31.99 67.06 33.12 66.27 33.12C65.92 33.12 65.88 33.09 65.88 32.77ZM139.88 32.77C139.88 31.87 141.19 30.27 141.78 30.44C142.14 30.54 142.75 31.19 142.75 31.46C142.75 31.99 141.06 33.12 140.27 33.12C139.92 33.12 139.88 33.09 139.88 32.77ZM58.01 19.39C57.86 19.11 58.02 18.45 58.32 18.11C58.65 17.75 59.00 18.01 59.00 18.63C59.00 19.41 58.30 19.94 58.01 19.39ZM38.72 14.61C38.06 14.23 39.01 13.29 43.24 10.12C43.56 9.88 43.94 9.58 44.09 9.45C44.44 9.13 45.79 8.61 46.44 8.54C47.36 8.43 48.25 9.34 48.25 10.39C48.25 10.99 47.58 12.31 47.08 12.67C45.76 13.65 44.46 14.05 41.23 14.50C39.21 14.78 39.02 14.79 38.72 14.61ZM120.52 11.62C120.11 11.45 120.21 11.01 120.74 10.66C121.23 10.33 121.90 10.29 122.18 10.57C122.83 11.23 121.56 12.03 120.52 11.62Z"/></svg></footer>
+
+<script type="module" src="land.js"></script>
+</body>
+</html>

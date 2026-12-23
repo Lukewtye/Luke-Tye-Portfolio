@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300">
+<defs>
+<linearGradient id="pcb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c8a3e"/><stop offset="1" stop-color="#0f5c26"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2e4e8"/><stop offset="1" stop-color="#9a9fa6"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="480" height="300" fill="url(#pcb)"/>
+<rect x="10" y="10" width="460" height="280" rx="16" fill="none" stroke="#0a4520" stroke-width="2"/>
+<g fill="none" stroke="#2fae5a" stroke-width="1.4" opacity="0.55" stroke-linecap="round">
+<path d="M188 136 L150 136 L150 118"/><path d="M296 138 L320 138 L320 118 L340 118"/><path d="M244 176 L244 210 L280 210"/><path d="M120 200 L160 200 L160 180"/>
+</g>
+<g><circle cx="30" cy="30" r="8" fill="#0a4520" stroke="#d8c27a" stroke-width="3"/><circle cx="450" cy="30" r="8" fill="#0a4520" stroke="#d8c27a" stroke-width="3"/>
+<circle cx="30" cy="270" r="8" fill="#0a4520" stroke="#d8c27a" stroke-width="3"/><circle cx="450" cy="270" r="8" fill="#0a4520" stroke="#d8c27a" stroke-width="3"/></g>
+<g><circle cx="42" cy="60" r="4.5" fill="#c23b52"/><circle cx="49" cy="56" r="4.5" fill="#c23b52"/><circle cx="49" cy="64" r="4.5" fill="#c23b52"/><circle cx="56" cy="58" r="4.5" fill="#c23b52"/><circle cx="56" cy="66" r="4.5" fill="#c23b52"/>
+<path d="M46 51 Q52 42 60 48" fill="none" stroke="#3fae5a" stroke-width="3" stroke-linecap="round"/></g>
+<text x="68" y="62" font-family="DejaVu Sans Mono,monospace" font-size="11" letter-spacing="1" fill="#eef3ee">RASPBERRY PI 5</text>
+<rect x="330" y="112" width="9" height="16" rx="1" fill="url(#metal)"/>
+<rect x="150" y="120" width="30" height="16" rx="2" fill="#15171a"/>
+<g fill="#d8b978"><rect x="150" y="150" width="6" height="4"/><rect x="160" y="150" width="6" height="4"/><rect x="170" y="196" width="6" height="4"/><rect x="330" y="150" width="6" height="4"/><rect x="340" y="150" width="6" height="4"/></g>
+<rect x="400" y="172" width="46" height="15" rx="2" fill="#1b1d20" stroke="#000" stroke-width="1"/>
+<g stroke="#d8c27a" stroke-width="1" opacity="0.8"><line x1="404" y1="176" x2="404" y2="183"/><line x1="408" y1="176" x2="408" y2="183"/><line x1="412" y1="176" x2="412" y2="183"/><line x1="416" y1="176" x2="416" y2="183"/><line x1="420" y1="176" x2="420" y2="183"/><line x1="424" y1="176" x2="424" y2="183"/></g>
+<circle cx="452" cy="220" r="7" fill="#1b1d20" stroke="#6d7178" stroke-width="1.5"/>
+<text x="90" y="248" font-family="DejaVu Sans Mono,monospace" font-size="8" fill="#eef3ee" letter-spacing="1">HDMI</text>
+<rect x="198" y="256" width="16" height="10" rx="1.5" fill="#eef1ee" stroke="#8a8e94" stroke-width="1"/>
+<rect x="316" y="254" width="34" height="13" rx="2" fill="#1b1d20" stroke="#000" stroke-width="1"/>
+<rect x="356" y="254" width="34" height="13" rx="2" fill="#1b1d20" stroke="#000" stroke-width="1"/>
+<g stroke="#d8c27a" stroke-width="0.8" opacity="0.7"><line x1="320" y1="257" x2="320" y2="264"/><line x1="326" y1="257" x2="326" y2="264"/><line x1="332" y1="257" x2="332" y2="264"/><line x1="338" y1="257" x2="338" y2="264"/><line x1="344" y1="257" x2="344" y2="264"/>
+<line x1="360" y1="257" x2="360" y2="264"/><line x1="366" y1="257" x2="366" y2="264"/><line x1="372" y1="257" x2="372" y2="264"/><line x1="378" y1="257" x2="378" y2="264"/><line x1="384" y1="257" x2="384" y2="264"/></g>
+</svg>
